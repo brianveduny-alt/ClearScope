@@ -1,10 +1,10 @@
-# Scope Guard for Jira Cloud
+# Clear Scope for Jira Cloud
 
-Scope Guard helps agencies, consultancies, and delivery teams track contract hours, monitor retainer budgets, and prevent scope creep directly inside Jira Cloud.
+Clear Scope helps agencies, consultancies, and delivery teams track contract hours, monitor retainer budgets, and prevent scope creep directly inside Jira Cloud.
 
 ## Installation
-1. Install **Scope Guard** from the Atlassian Marketplace into your Jira Cloud site.
-2. Open any Jira project and navigate to **Scope Guard** in the project sidebar.
+1. Install **Clear Scope** from the Atlassian Marketplace into your Jira Cloud site.
+2. Open any Jira project and navigate to **Clear Scope** in the project sidebar.
 
 ## Getting Started
 1. **Set Your Contract Budget:** Enter the total contracted hours or monthly retainer limit for your project.
