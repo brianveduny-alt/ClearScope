@@ -1,0 +1,17 @@
+{
+  "name": "scope-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jira Forge app: contracted hours and billing rate vs. logged work, with out-of-scope flags",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@forge/api": "^6.0.0",
+    "@forge/bridge": "^5.1.0",
+    "@forge/kvs": "^1.0.0",
+    "@forge/react": "^11.2.0",
+    "@forge/resolver": "^1.6.0",
+    "react": "^18.2.0"
+  }
+}
